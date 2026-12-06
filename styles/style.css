@@ -84,7 +84,7 @@
 }
 
 .filter-hue-rotate {
-  filter: hue-rotate(45deg);
+  filter: hue-rotate(-45deg);
 }
 
 .filter-invert {
